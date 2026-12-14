@@ -1,20 +1,66 @@
 {
-  "id": "./",
-  "name": "AI Data Automation Engineering – 52 Weeks",
-  "short_name": "AI Automation 52W",
-  "description": "منهاج عملي لمدة 52 أسبوعًا لتعلم هندسة أتمتة البيانات والذكاء الاصطناعي.",
-  "lang": "ar",
-  "dir": "rtl",
-  "start_url": "./index.html",
+  "id": "/",
+  "name": "AI Automation 52W",
+  "short_name": "AI Auto 52W",
+  "description": "AI Data Automation web application for smart workflows and task automation.",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
-  "background_color": "#0f172a",
+  "orientation": "any",
+  "background_color": "#ffffff",
   "theme_color": "#0f172a",
-  "categories": ["education", "productivity"],
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["productivity", "utilities", "business"],
   "icons": [
-    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "./icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshots/desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "AI Automation 52W Desktop View"
+    },
+    {
+      "src": "./screenshots/mobile.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "AI Automation 52W Mobile View"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Open Dashboard",
+      "short_name": "Dashboard",
+      "description": "Open the main AI Automation workspace",
+      "url": "./",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }
